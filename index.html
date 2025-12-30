@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mina AbuSeifen Hanna - Professional Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- FontAwesome (for additional icons if needed) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">Mina AbuSeifen Hanna</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#instructor">As Instructor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#developer">As Developer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certifications">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section py-6">
+        <div class="container text-center">
+            <div class="mb-4">
+                <button id="instructor-toggle" class="btn btn-primary me-3">The Instructor</button>
+                <button id="developer-toggle" class="btn btn-info">The Developer</button>
+            </div>
+            <div id="instructor-view" class="identity-view">
+                <img src="profile.jpg" alt="Mina AbuSeifen Hanna" class="profile-img mb-4" data-aos="fade-in">
+                <h1 class="display-4" data-aos="fade-up">Mina AbuSeifen Hanna</h1>
+                <p class="lead" data-aos="fade-up" data-aos-delay="200">Expert Instructor in .NET, Flutter, and Programming Training</p>
+                <p data-aos="fade-up" data-aos-delay="400">Empowering learners with cutting-edge skills in software development and mobile app creation.</p>
+            </div>
+            <div id="developer-view" class="identity-view" style="display: none;">
+                <img src="profile.jpg" alt="Mina AbuSeifen Hanna" class="profile-img mb-4" data-aos="fade-in">
+                <h1 class="display-4" data-aos="fade-up">Mina AbuSeifen Hanna</h1>
+                <p class="lead" data-aos="fade-up" data-aos-delay="200">Skilled Developer specializing in .NET and Flutter Applications</p>
+                <p data-aos="fade-up" data-aos-delay="400">Building robust, scalable solutions for web and mobile platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section id="instructor" class="section py-6 bg-secondary">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">As Instructor</h2>
+            <p class="text-center mb-4" data-aos="fade-up" data-aos-delay="200">Showcasing teaching experiences and training sessions in .NET, Flutter, and general programming.</p>
+            <div id="instructor-carousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up" data-aos-delay="400">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="Images/As Instructor/image1.jpg" class="d-block w-100" alt="Instructor Image 1">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>.NET Training Session</h5>
+                            <p>Hands-on workshop on ASP.NET Core development.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Images/As Instructor/image2.jpg" class="d-block w-100" alt="Instructor Image 2">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Flutter Workshop</h5>
+                            <p>Interactive session on building cross-platform mobile apps.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Images/As Instructor/image3.jpg" class="d-block w-100" alt="Instructor Image 3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Programming Fundamentals</h5>
+                            <p>Introduction to core programming concepts and best practices.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#instructor-carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#instructor-carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section id="developer" class="section py-6">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">As Developer</h2>
+            <p class="text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+                Highlighting key projects and applications developed using .NET and Flutter technologies.</p>
+            
+            <div class="row" data-aos="fade-up" data-aos-delay="400">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 project-card">
+                        <div class="position-relative">
+                            <img src="Images/As Developer/p1.png" class="card-img-top" alt="Project 1">
+                            <div class="overlay">
+                                <p>About Project</p>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Hotel Property Management System (PMS) – Back-End</h5>
+                            <p class="card-text">
+
+Clean Architecture Layers:
+
+Presentation (Controllers & API)
+
+Application (Use Cases & Services)
+
+Domain (Entities & Business Logic)
+
+Infrastructure (Repositories & DbContext)
+
+Core Entities: Guest, Room, Reservation, SpaService, SpaAppointment, SpaTherapist, TreatmentRoom
+
+SPA Workflow: Guest selects service → Book appointment → Assign therapist & room → Service delivered → Charge to room folio
+
+This back-end system is ready for integration with front-end applications, mobile apps, or web portals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 project-card">
+                        <div class="position-relative">
+                            <img src="Images/As Developer/p2.jpg" class="card-img-top" alt="Project 2">
+                            <div class="overlay">
+                                <p>About Project</p>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Marina Cash – Personal E-Wallet & Portfolio Management App</h5>
+                            <p class="card-text">Marina Cash is a Flutter mobile application that enables users to manage their electronic wallets and personal portfolios efficiently.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 project-card">
+                        <div class="position-relative">
+                            <img src="Images/As Developer/p3.jpg" class="card-img-top" alt="Project 3">
+                            <div class="overlay">
+                                <p>About Project</p>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Iftaqedni – Location & Contact Sharing App</h5>
+                            <p class="card-text">Iftaqedni is a Flutter mobile application designed to help users share their real-time location and important contact information securely with family and friends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section py-6 bg-secondary">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Certifications</h2>
+            <p class="text-center mb-4" data-aos="fade-up" data-aos-delay="200">Professional certifications showcasing expertise in various technologies and methodologies.</p>
+            <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="400">
+                <div class="col-6 col-md-4 col-lg-2 mb-3">
+                    <img src="Images/Certificates/cert1.jpg" class="img-fluid cert-img rounded" alt="Certificate 1" data-bs-toggle="modal" data-bs-target="#certModal1">
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-3">
+                    <img src="Images/Certificates/cert2.jpg" class="img-fluid cert-img rounded" alt="Certificate 2" data-bs-toggle="modal" data-bs-target="#certModal2">
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-3">
+                    <img src="Images/Certificates/cert3.jpg" class="img-fluid cert-img rounded" alt="Certificate 3" data-bs-toggle="modal" data-bs-target="#certModal3">
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-3">
+                    <img src="Images/Certificates/cert4.jpg" class="img-fluid cert-img rounded" alt="Certificate 4" data-bs-toggle="modal" data-bs-target="#certModal4">
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-3">
+                    <img src="Images/Certificates/cert5.jpg" class="img-fluid cert-img rounded" alt="Certificate 5" data-bs-toggle="modal" data-bs-target="#certModal5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Companies Section -->
+    <section id="experience" class="section py-6">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Experience & Companies</h2>
+            <p class="text-center mb-4" data-aos="fade-up" data-aos-delay="200">Professional journey and collaborations with leading companies in the tech industry.</p>
+            <div class="row" data-aos="fade-up" data-aos-delay="400">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 exp-card">
+                        <div class="card-body text-center">
+                           <img  src="Images/g.jpeg"  alt="Company Logo" class="mb-3" style="width: 80px; height: auto;">   
+                            <h5 class="card-title">Tech Gear Solutions</h5>
+                            <p class="card-text"><strong>Role:</strong> Senior .NET Developer</p>
+                            <p class="card-text">Led development of enterprise applications using ASP.NET Core, implementing microservices architecture and CI/CD pipelines.</p>
+                            <a href="https://tech-gear.net/" class="btn btn-primary" target="_blank">Visit Company</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 exp-card">
+                        <div class="card-body text-center">
+<img  src="Images/s.jpeg"  alt="Company Logo" class="mb-3" style="width: 80px; height: auto;">   
+                           
+<h5 class="card-title">Tech Spot Canadain</h5>
+                            <p class="card-text"><strong>Role:</strong> Flutter Instructor</p>
+                            <p class="card-text">Developed and teaching cross-platform mobile applications, focusing on UI/UX design and performance optimization for iOS and Android.</p>
+                            <a href="https://www.facebook.com/share/1812XAZGzo/" class="btn btn-primary" target="_blank">Visit Company</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 exp-card">
+                        <div class="card-body text-center">
+
+                            <img  src="Images/f.jpeg"  alt="Company Logo" class="mb-3" style="width: 80px; height: auto;">                            <h5 class="card-title">Simplife EG</h5>
+                            <p class="card-text"><strong>Role:</strong> Programming Instructor</p>
+                            <p class="card-text">Conducted training sessions and workshops on software development, mentoring students in .NET and Flutter technologies.</p>
+                            <a href="https://simplifeeg.renderforestsites.com/" class="btn btn-primary" target="_blank">Visit Company</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section py-6 bg-secondary">
+        <div class="container text-center">
+            <h2 class="mb-4" data-aos="fade-up">Get In Touch</h2>
+            <p class="mb-4" data-aos="fade-up" data-aos-delay="200">Connect with me on social platforms or via WhatsApp.</p>
+            <div class="d-flex justify-content-center gap-3" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://wa.me/01020738214" class="btn btn-success" target="_blank"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+                <a href="https://linkedin.com/in/mina-abuseifen-hanna" class="btn btn-primary" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a href="https://facebook.com/mina.abuseifen.hanna" class="btn btn-primary" target="_blank"><i class="bi bi-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Modals -->
+    <div class="modal fade" id="certModal1" tabindex="-1" aria-labelledby="certModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certModal1Label">Certificate 1</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="Images/Certificates/cert1.jpg" class="img-fluid" alt="Certificate 1">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="certModal2" tabindex="-1" aria-labelledby="certModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certModal2Label">Certificate 2</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="Images/Certificates/cert2.jpg" class="img-fluid" alt="Certificate 2">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="certModal3" tabindex="-1" aria-labelledby="certModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certModal3Label">Certificate 3</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="Images/Certificates/cert3.jpg" class="img-fluid" alt="Certificate 3">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="certModal4" tabindex="-1" aria-labelledby="certModal4Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certModal4Label">Certificate 4</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="Images/Certificates/cert4.jpg" class="img-fluid" alt="Certificate 4">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="certModal5" tabindex="-1" aria-labelledby="certModal5Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certModal5Label">Certificate 5</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="Images/Certificates/cert5.jpg" class="img-fluid" alt="Certificate 5">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
